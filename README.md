@@ -78,9 +78,10 @@ m\frac{dv}{dt} = -(\sigma V B^{2})\,v - C_d\rho A v^{2}
 \]
 
   Notes:
-  - \(\sigma V B^{2} v\) has dimensions of force; the previous extra length factor \(L\) did not and is removed.
-  - The electromagnetic term above is **damping** (opposes motion), not a net driving torque.
-  - A true drive term requires a separate, explicit derivation (applied \(\mathbf{J}\) or external work) — see open checklist item on torque vs damping.
+
+- \(\sigma V B^{2} v\) has dimensions of force; the previous extra length factor \(L\) did not and is removed.
+- The electromagnetic term above is **damping** (opposes motion), not a net driving torque.
+- A true drive term requires a separate, explicit derivation (applied \(\mathbf{J}\) or external work) — see open checklist item on torque vs damping.
 
 \[
 m\frac{dv}{dt} = (\sigma V B^{2} L)\,v - C_d\rho A v^{2}
