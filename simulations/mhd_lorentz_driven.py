@@ -76,21 +76,28 @@ plt.xlabel("Time (s)")   # not ms
 # and if you had t * 1e3, use just t
 )
 
-t = np.linspace(0, 0.05, 800)
+t = np.linspace(0, 5.0, 800)
 v = sol.sol(t)[0]
 
 plt.figure(figsize=(9, 5))
-plt.plot(t * 1e3, v, color="#00B4D8", lw=2.2, label="v(t)")
+plt.plot(t, v, color="#00B4D8", lw=2.2, label="v(t)")
 if v_term > 0:
     plt.axhline(v_term, color="#E63946", ls="--", lw=1.5,
                 label=f"v_terminal ≈ {v_term:.4f} m/s")
-plt.xlabel("Time (ms)")
+plt.xlabel("Time (s)")
 plt.ylabel("Velocity (m/s)")
 plt.title(f"MHD damping + drag + applied drive ({DRIVE_MODE})")
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
 plt.show()
+
+print("=== Driven MHD stub ===")
+print(f"Drive mode: {DRIVE_MODE}")
+print(f"k = σVB² = {k:.3e} 1/s")
+print(f"Predicted v_terminal ≈ {v_term:.5f} m/s")
+print(f"Sim final v = {v[-1]:.5f} m/s")
+print("Damping still present; steady flow only because F_drive ≠ 0.")
 
 print("=== Driven MHD stub ===")
 print(f"Drive mode: {DRIVE_MODE}")
