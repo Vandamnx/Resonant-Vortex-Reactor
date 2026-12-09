@@ -71,14 +71,6 @@ sol = solve_ivp(
 t = np.linspace(0, 5.0, 800)
 v = sol.sol(t)[0]
 
-# in the plot:
-plt.xlabel("Time (s)")   # not ms
-# and if you had t * 1e3, use just t
-)
-
-t = np.linspace(0, 5.0, 800)
-v = sol.sol(t)[0]
-
 plt.figure(figsize=(9, 5))
 plt.plot(t, v, color="#00B4D8", lw=2.2, label="v(t)")
 if v_term > 0:
