@@ -84,7 +84,7 @@ m\frac{dv}{dt} = -(\sigma V B^{2})\,v - C_d\rho A v^{2}
 - The electromagnetic term above is **damping** (opposes motion). It does not by itself supply net driving torque.
 - A true drive term requires a separate derivation (applied \(\mathbf{J}\) from the DRSSTC / external circuit, or mechanical input). See torque-vs-damping quick note below.
 
- ## Quick Note
+## Quick Note
 
 **Torque vs damping (open but constrained)**
 Passive \(\mathbf{v}\times\mathbf{B}\) induction produces damping only.
