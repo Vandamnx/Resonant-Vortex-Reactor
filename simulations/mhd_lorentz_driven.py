@@ -34,15 +34,15 @@ def mhd_rhs(t, v, params, drive_mode):
     return [damp + drag + F_drive]
 
 
-# --- Parameters ---
+# --- Parameters (tuned for visible 2–5 s ramp) ---
 sigma = 3.4e6     # S/m   Galinstan
-V = 1.0e-6        # m³    smaller effective volume (tube segment scale)
+V = 5.0e-7        # m³    effective volume (sets tau ~ 0.9 s)
 B = 0.8           # T
 Cd = 0.8
 rho = 6440        # kg/m³
 A = 5.0e-5        # m²
-F_whip = 2.0e-3   # N     mild mechanical drive (tune)
-J_app = 1.0e4     # A/m²  applied current density proxy (tune)
+F_whip = 0.15     # N     mechanical whip drive
+J_app = 2.0e5     # A/m²  applied current proxy
 
 params = [sigma, V, B, Cd, rho, A, F_whip, J_app]
 
