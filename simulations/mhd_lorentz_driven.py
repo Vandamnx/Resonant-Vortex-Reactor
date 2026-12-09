@@ -60,12 +60,20 @@ else:
 
 sol = solve_ivp(
     mhd_rhs,
-    [0, 0.05],
+    [0, 5.0],          # was [0, 0.05]
     [0.0],
     args=(params, DRIVE_MODE),
     dense_output=True,
     rtol=1e-8,
     atol=1e-10,
+)
+
+t = np.linspace(0, 5.0, 800)
+v = sol.sol(t)[0]
+
+# in the plot:
+plt.xlabel("Time (s)")   # not ms
+# and if you had t * 1e3, use just t
 )
 
 t = np.linspace(0, 0.05, 800)
