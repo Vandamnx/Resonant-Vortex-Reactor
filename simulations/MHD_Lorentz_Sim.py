@@ -10,7 +10,7 @@ Governing equation (m = 1 for normalized mass):
 - No applied J → no net EM drive. Terminal state is rest unless an
   external drive (mechanical whip or applied current) is added.
 
-Run: python mhd_lorentz_stub.py
+Run: python MHD_Lorentz_stub.py
 """
 
 import numpy as np
