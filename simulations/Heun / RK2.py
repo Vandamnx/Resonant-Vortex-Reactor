@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adaptive-step thixotropic cycle (embedded Heun / RK2)."""
+"""Adaptive-step thixotropic cycle (embedded Heun/RK2)."""
 
 from __future__ import annotations
 
