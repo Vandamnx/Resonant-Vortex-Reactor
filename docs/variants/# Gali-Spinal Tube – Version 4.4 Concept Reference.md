@@ -119,5 +119,3 @@ Two populations with different density and magnetic character will collide, tran
 
 **Document purpose**  
 Quick reference for the Version 4.4 concept so the idea can be revisited, sketched, simulated, or refined without losing the thread.  
-
-End of reference.  
