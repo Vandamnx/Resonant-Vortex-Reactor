@@ -16,7 +16,7 @@ Replace free Galinstan liquid-metal carrier with two specialized elements:
 - **Discrete heavy actors**: Mercury (Hg) sealed inside robust spheres (thick hardened glass or fluoropolymer membrane).
   → Supplies high density (~13.5 g cm⁻³) for strong centrifugal loading, elevated impact energy, and inertial drive of the whip-head self-ramp and sonic-threshold zone.
 
-Free liquid-metal alloy is eliminated. Toxicity and vapor risk of mercury are contained as long as the spheres remain intact.
+- Free liquid-metal alloy is eliminated. Toxicity and vapor risk of mercury are contained as long as the spheres remain intact.
 
 ---
 
@@ -31,11 +31,11 @@ Free liquid-metal alloy is eliminated. Toxicity and vapor risk of mercury are co
 
 ### 2.2 Carrier Fluid
 
-**Energy-head variant**
+## **Energy-head variant**
 
 - 40 % DMSO + deionized water + finely purified magnetite particulate (loading TBD, typically low vol% to control viscosity).
 
-**Healing-head variant**
+## **Healing-head variant**
 
 - Ultra-pure deionized / dark water + very low loading of the same purified magnetite particulate (keep conductivity and dielectric loss minimal).
 
