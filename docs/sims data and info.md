@@ -1,4 +1,4 @@
-### Resonant Vortex Reactor / Gali-Spinal Tube
+ ### Resonant Vortex Reactor / Gali-Spinal Tube
 
 - Simulation & Analysis Report — 2026-11-17
 
